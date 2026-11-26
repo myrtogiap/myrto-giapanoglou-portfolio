@@ -1,0 +1,165 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>myrmic | Photography</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222222;
+            padding: 35px 5%;
+        }
+
+        /* HEADER */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 45px;
+        }
+
+        h1 {
+            font-size: 27px;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222222;
+            margin-left: 30px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #999999;
+        }
+
+        /* GALLERY - TWO PHOTOS PER ROW */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            align-items: start;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            transition: opacity 0.3s;
+        }
+
+        .gallery img:hover {
+            opacity: 0.8;
+        }
+
+        /* FOOTER */
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dddddd;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            body {
+                padding: 25px 4%;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 12px;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>myrmic</h1>
+
+        <nav>
+            <a href="index.html">PORTFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- PHOTOGRAPHY GALLERY -->
+
+    <main>
+        <div class="gallery">
+
+            <img src="images/11.JPEG" alt="Photography 1">
+            <img src="images/0.jpg" alt="Photography 2">
+            <img src="images/9.jpg" alt="Photography 3">
+            <img src="images/1.JPG" alt="Photography 4">
+            <img src="images/5.jpg" alt="Photography 5">
+            <img src="images/4.jpg" alt="Photography 6">
+            <img src="images/7.jpg" alt="Photography 8">
+            <img src="images/8.jpg" alt="Photography 8">
+            <img src="images/11.JPEG" alt="Photography 0">
+            <img src="images/15.JPEG" alt="Photography 11">
+            <img src="images/17.JPEG" alt="Photography 14">
+            <img src="images/18.JPEG" alt="Photography 9">
+            <img src="images/3.jpg" alt="Photography 15">
+            <img src="images/6.jpg" alt="Photography 9">
+            <img src="images/16.JPEG" alt="Photography 16">
+             <img src="images/14.JPEG" alt="Photography 12">
+            <img src="images/19.JPEG" alt="Photography 17">
+            <img src="images/10.JPEG" alt="Photography 18">
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 Myrto Giapanoglou</p>
+    </footer>
+
+</body>
+</html>

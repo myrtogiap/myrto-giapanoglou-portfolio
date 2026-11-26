@@ -1,0 +1,214 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>myrmic | Contact</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222222;
+            padding: 35px 5%;
+        }
+
+        /* HEADER */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 27px;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222222;
+            margin-left: 30px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #999999;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 42px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            color: #777777;
+            font-size: 15px;
+            margin-bottom: 55px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        .contact-item h3 {
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            color: #999999;
+            margin-bottom: 10px;
+        }
+
+        .contact-item a {
+            color: #222222;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: #999999;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding-top: 20px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            body {
+                padding: 25px 4%;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 12px;
+            }
+
+            .contact h2 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>myrmic</h1>
+
+        <nav>
+            <a href="index.html">PORTFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTACT INFORMATION -->
+
+    <main class="contact">
+
+        <div class="contact-info">
+
+            <!-- PHONE -->
+
+            <div class="contact-item">
+
+                <h3>PHONE</h3>
+
+                <a href="tel:+33600000000">
+                    +33 759682147 <br> +30 6939428213
+                </a>
+
+            </div>
+
+            <!-- INSTAGRAM -->
+
+            <div class="contact-item">
+
+                <h3>INSTAGRAM</h3>
+
+                <a href="https://www.instagram.com/YOUR_USERNAME/"
+                   target="_blank">
+
+                    @myrmic_
+
+                </a>
+
+            </div>
+
+            <!-- LINKEDIN -->
+
+            <div class="contact-item">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="contact-item">
+
+                <h3>EMAIL</h3>
+
+                <a href="mailto:your.email@example.com">
+                    myrtogiap@gmail.com
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 Myrto Giapanoglou
+
+    </footer>
+
+</body>
+</html>
